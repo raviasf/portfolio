@@ -1,11 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | R Bishnoi</title>
+
+    <meta name="description" content="Profile of R Bishnoi, a software engineer with a passion for building scalable and efficient systems.">
+    <link rel="stylesheet" href="/styles.css"> 
+    <script type="module" src="/main.js" defer></script>
+
 </head>
 <body>
+    <header class="header">
+        <nav aria-label="Navigation">
+            <div class="logo">R Bishnoi</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#projects">Engineering</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1>Building robust systems and efficient algorithms.</h1>
+            <p>Computer Science Engineering focused on low-level architecture, thread management, and performance optimization.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-pri">View Projects</a>
+                <a href="/resume.pdf" target="_blank" class="btn btn-sec">Download CV</a>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2>Core Engineering</h2>
+            
+            <div class="project-grid" id="project-container">
+                
+                <article class="project-card">
+                    <h3>Multi-threaded HTTP Server</h3>
+                    <p>A custom C++ web server utilizing thread pools and task queues to handle concurrent requests efficiently without heavy framework overhead.</p>
+                    <ul class="tech-stack">
+                        <li>C++</li>
+                        <li>POSIX Threads</li>
+                        <li>Socket Programming</li>
+                    </ul>
+                    <a href="https://github.com/raviasf/http-server" target="_blank" aria-label="View source code for HTTP Server">View Source</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>GSoC 2026: OpenAFS / EROFS Research</h3>
+                    <p>Open-source contributions and technical proposals focusing on Industry standard low level programming</p>
+                    <ul class="tech-stack">
+                        <li>C</li>
+                        <li>Linux Kernel</li>
+                        <li>Systems Design</li>
+                    </ul>
+                    <a href="https://github.com/raviasf" target="_blank" aria-label="View details for GSoC Research">View Details</a>
+                </article>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 R Bishnoi. All rights reserved.</p>
+        <ul class="social-links">
+            <li><a href="https://github.com/raviasf" aria-label="GitHub">GitHub</a></li>
+            <li><a href="https://leetcode.com/raviasf" aria-label="LeetCode">LeetCode</a></li>
+            <li><a href="https://linkedin.com/in/raviasf" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+    </footer>
 
 </body>
 </html>
