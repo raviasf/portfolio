@@ -1,2 +1,6 @@
-target/
+# Rust build artifacts
+/target/
+**/target/
+
+# Environment
 .env
